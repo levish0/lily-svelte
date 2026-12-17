@@ -48,6 +48,6 @@
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.72.2",
 		"wait-on": "^9.5.1",
-		"wrangler": "4.149.0"
+		"wrangler": "4.173.1"
 	}
 }
