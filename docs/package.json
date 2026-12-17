@@ -78,7 +78,7 @@
 		"d3-scale": "^4.0.2",
 		"d3-shape": "^3.2.0",
 		"formsnap": "^2.1.0",
-		"layerchart": "2.0.1",
+		"layerchart": "2.17.0",
 		"mode-watcher": "^1.1.0",
 		"runed": "^0.38.0",
 		"svelte-easy-crop": "^5.0.1",
